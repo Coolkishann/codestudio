@@ -7,7 +7,7 @@ export const Footer = () => {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           {/* Company Info */}
           <div className="md:col-span-1">
-            <h3 className="text-lg font-semibold text-emerald-600">CodeStudios</h3>
+            <h3 className="text-lg font-semibold text-emerald-600">C2P Ventures</h3>
             <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
               Crafting exceptional digital experiences through innovative web and mobile solutions.
             </p>
@@ -46,7 +46,7 @@ export const Footer = () => {
 
         <div className="mt-8 border-t border-gray-200 pt-8 dark:border-gray-800">
           <p className="text-center text-sm text-gray-600 dark:text-gray-400">
-            © 2024 CodeStudios. All rights reserved.
+            © 2024 C2P Ventures. All rights reserved.
           </p>
         </div>
       </div>

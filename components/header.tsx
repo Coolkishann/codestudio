@@ -30,7 +30,7 @@ export const Header = () => {
       <div className="flex items-center justify-between px-6 py-4">
         {/* Logo */}
         <a href="/" className="text-xl ml-10 font-bold text-white">
-          CodeStudios
+          C2P Ventures
         </a>
 
         {/* Menu button */}

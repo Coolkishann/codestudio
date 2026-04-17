@@ -8,23 +8,23 @@ import { ExternalLink } from "lucide-react"
 export function Portfolio() {
   const scrollRef = useRef<HTMLDivElement>(null)
 
-  const projects = [
-    {
-      title: "E-commerce Platform",
-      image: "/placeholder.svg?height=300&width=500",
-      link: "https://example.com",
-    },
-    {
-      title: "Fitness Tracking App",
-      image: "/placeholder.svg?height=300&width=500",
-      link: "https://example.com",
-    },
-    {
-      title: "SaaS Analytics Dashboard",
-      image: "/placeholder.svg?height=300&width=500",
-      link: "https://example.com",
-    },
-  ]
+const projects = [
+  {
+    title: "E-commerce Platform",
+    image: "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=500&q=80",
+    link: "https://example.com",
+  },
+  {
+    title: "Fitness Tracking App",
+    image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=500&q=80",
+    link: "https://example.com",
+  },
+  {
+    title: "SaaS Analytics Dashboard",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=500&q=80",
+    link: "https://example.com",
+  },
+]
 
   // Auto scroll effect
   useEffect(() => {

@@ -70,7 +70,7 @@ export function Services() {
         {services.map((service, i) => (
           <Card
             key={i}
-            className="min-w-[420px] h-[400px] rounded-3xl border border-transparent bg-card/80 backdrop-blur-md p-6 relative group overflow-hidden cursor-pointer shadow-lg transition-shadow duration-500 hover:shadow-2xl"
+            className="min-w-[420px] h-[400px] rounded-3xl border border-transparent bg-card/50 backdrop-blur-md p-6 relative group overflow-hidden cursor-pointer shadow-lg transition-shadow duration-500 hover:shadow-2xl"
           >
             {/* Background Image */}
             <div className="absolute inset-0 z-0 overflow-hidden rounded-3xl">
@@ -81,7 +81,7 @@ export function Services() {
                 loading="lazy"
                 draggable={false}
               />
-              <div className="absolute inset-0 bg-black/70 group-hover:bg-black/30 transition-colors rounded-3xl" />
+              <div className="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors rounded-3xl" />
             </div>
 
             {/* Content pinned to bottom */}

@@ -113,7 +113,7 @@ export function Home() {
           <div className="hero-reveal_split relative w-full text-center">
             <div className="hero-reveal_split_item flex min-h-screen items-center justify-center">
               <p className="opacity-50 text-[clamp(2rem,6vw,5rem)] leading-[clamp(2.5rem,7vw,6rem)] uppercase">
-                CodeStudios
+                C2P VENTURES
               </p>
             </div>
             <div
@@ -121,7 +121,7 @@ export function Home() {
               aria-hidden="true"
             >
               <p className="opacity-50 text-[clamp(2rem,6vw,5rem)] leading-[clamp(2.5rem,7vw,6rem)] uppercase">
-                CodeStudios
+                C2P VENTURES
               </p>
             </div>
           </div>
